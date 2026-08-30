@@ -1,2 +1,2 @@
 # germanoerbrecht.github.io
-Sou um ex help desk que engressou no ramo de venda de veiculos que hoje busca voltar para area da tecnologia porem com toda uma bagagem de conhecimento de pessoas e venda de produtos de alto valor.
+Profissional com experiência em Help Desk e vendas consultivas, atualmente graduando em Engenharia de Software. Busco unir minha experiência em tecnologia, relacionamento com clientes e negociação de alto valor para construir soluções que conectem tecnologia e negócios.
